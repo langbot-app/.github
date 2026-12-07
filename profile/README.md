@@ -17,7 +17,7 @@
 **[LangBot](https://github.com/langbot-app/LangBot)** is an open-source platform for building and running AI agents across **Discord, Telegram, Slack, LINE, WeChat, QQ, Lark, DingTalk** and more. Connect your preferred models, knowledge bases, and tools to create support assistants, automate team workflows, or help manage your community — all from one web dashboard.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/langbot-app/LangBot/master/res/dashboard-overview.png" alt="LangBot web dashboard showing message traffic, model calls, active sessions, and runtime status" width="720"/>
+  <img src="https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-overview.png" alt="LangBot web dashboard with a live debug chat — monitoring, models and conversations in one place" width="720"/>
 </p>
 
 ### Highlights
