@@ -75,7 +75,7 @@ For either self-hosted option, open `http://localhost:5300` (or `http://YOUR_SER
 | 📖 **Documentation** | [langbot.app/docs](https://langbot.app/docs/en/insight/guide/) |
 | ☁️ **Cloud** | [cloud.langbot.app](https://cloud.langbot.app) |
 | 🧩 **Extension Marketplace** | [space.langbot.app/market](https://space.langbot.app/market) |
-| 🗺️ **Roadmap** | [langbot.featurebase.app/roadmap](https://langbot.featurebase.app/roadmap) |
+| 🗺️ **Roadmap** | [langbot.app/en/roadmap](https://langbot.app/en/roadmap) |
 | 📝 **Blog** | [langbot.app/en/blog](https://langbot.app/en/blog) |
 
 ### Repositories
@@ -89,7 +89,7 @@ For either self-hosted option, open `http://localhost:5300` (or `http://YOUR_SER
 
 - [Discord](https://discord.gg/wdNEHETs87) (chat with the community and get help)
 - [QQ Group (1030838208)](https://qm.qq.com/q/IrlV8QFacU) (中文社区)
-- [Feature Requests & Roadmap](https://langbot.featurebase.app/roadmap) (share ideas and vote on upcoming features)
+- [Roadmap](https://langbot.app/en/roadmap) (see what's planned and vote on upcoming features)
 
 ---
 
