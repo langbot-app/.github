@@ -11,6 +11,7 @@
   <a href="https://github.com/langbot-app/LangBot"><img src="https://img.shields.io/github/stars/langbot-app/LangBot?style=social" alt="GitHub Stars"></a>
   <a href="https://github.com/langbot-app/LangBot/releases/latest"><img src="https://img.shields.io/github/v/release/langbot-app/LangBot" alt="Release"></a>
   <a href="https://discord.gg/wdNEHETs87"><img src="https://img.shields.io/discord/1335141740050649118?logo=discord&label=Discord&color=%235462eb" alt="Discord"></a>
+  <a href="https://x.com/langbotapp"><img src="https://img.shields.io/badge/X-%40langbotapp-000000?logo=x&logoColor=white" alt="X (@langbotapp)"></a>
 </p>
 
 ---
