@@ -27,7 +27,7 @@
 - **In the chat apps people already use.** Nobody has to switch tools or install a new app, and you manage all chat platforms from one web dashboard.
 - **Connects the AI you already have.** Pick models from OpenAI, Anthropic Claude, Gemini or DeepSeek, run local models with Ollama, connect existing Dify, Coze or n8n apps, or load your own documents into a knowledge base.
 - **Workflows for repeatable tasks.** Describe what you need to the Workspace assistant, and it builds the flow on a visual canvas, runs a test and enables it after you confirm.
-- **Built for business and team operations.** Includes exception handling, rate limiting, access control, sensitive-word filtering, message and model call logs, usage monitoring, alerts, role-based workspace collaboration and CSV export. Licensed under Apache 2.0 for commercial use, with enterprise support available.
+- **Built for business and team operations.** Includes exception handling, rate limiting, access control, sensitive-word filtering, message and model call logs, usage monitoring, alerts, role-based workspace collaboration and CSV export. Commercial use is allowed under the [LangBot Community License](https://github.com/langbot-app/LangBot/blob/master/LICENSE), based on Apache 2.0; paid services for more than 5 commercial customers require written authorization. Enterprise support is available.
 
 ### Get Started
 
