@@ -16,7 +16,7 @@
 
 ---
 
-**[LangBot](https://github.com/langbot-app/LangBot)** brings AI assistants into **Slack, Discord, Telegram, WeChat, QQ, Lark** and other chat apps to look after your community, take routine work off your team and answer customer questions. It is open source: you can host it yourself or use it online.
+**[LangBot](https://github.com/langbot-app/LangBot)** brings AI assistants into **Slack, Discord, Telegram, WeChat, QQ, Lark** and other chat apps to look after your community, take routine work off your team and answer customer questions. You can host the Community Edition yourself or use LangBot online.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-overview.png" alt="LangBot web dashboard showing the workflow editor, live debug chat, monitoring, and model settings" width="720"/>
