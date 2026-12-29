@@ -1,11 +1,6 @@
 <p align="center">
-  <a href="https://langbot.app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/langbot-app/.github/main/profile/assets/brand/readme-dark-en.png">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/langbot-app/.github/main/profile/assets/brand/readme-light-en.png">
-      <img src="https://raw.githubusercontent.com/langbot-app/.github/main/profile/assets/brand/readme-light-en.png" width="100%" alt="LangBot — AI agents that work in your chats.">
-    </picture>
-  </a>
+  <a href="https://langbot.app/#gh-light-mode-only"><img src="https://raw.githubusercontent.com/langbot-app/.github/main/profile/assets/brand/readme-light-en.png" width="100%" alt="LangBot — AI agents that work in your chats."></a>
+  <a href="https://langbot.app/#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/langbot-app/.github/main/profile/assets/brand/readme-dark-en.png" width="100%" alt="LangBot — AI agents that work in your chats."></a>
 </p>
 
 <p align="center">让 AI 在对话里干活</p>
