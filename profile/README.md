@@ -1,10 +1,13 @@
 <p align="center">
   <a href="https://langbot.app">
-    <img width="130" src="https://raw.githubusercontent.com/langbot-app/.github/main/profile/assets/logo-blue.png" alt="LangBot"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/langbot-app/.github/main/profile/assets/brand/readme-dark-en.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/langbot-app/.github/main/profile/assets/brand/readme-light-en.png">
+      <img src="https://raw.githubusercontent.com/langbot-app/.github/main/profile/assets/brand/readme-light-en.png" width="100%" alt="LangBot — AI agents that work in your chats.">
+    </picture>
   </a>
 </p>
 
-<h3 align="center">AI agents that work in your chats.</h3>
 <p align="center">让 AI 在对话里干活</p>
 
 <p align="center">
