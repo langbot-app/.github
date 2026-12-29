@@ -36,7 +36,7 @@
 
 #### LangBot Cloud (Recommended)
 
-[![Deploy on LangBot Cloud](https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-cloud.svg)](https://cloud.langbot.app)
+[![Use LangBot Cloud](https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-cloud.svg)](https://cloud.langbot.app)
 
 [cloud.langbot.app](https://cloud.langbot.app)
 
